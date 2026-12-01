@@ -252,10 +252,9 @@ file(REMOVE_RECURSE "${CURRENT_PACKAGES_DIR}/debug/tools")
 file(REMOVE_RECURSE "${CURRENT_PACKAGES_DIR}/debug/include")
 file(REMOVE_RECURSE "${CURRENT_PACKAGES_DIR}/doc"  "${CURRENT_PACKAGES_DIR}/debug/doc")
 
-# LEMON is supplied by the lemon-ng dependency, but the umbrella's bundled
-# MCFLemonSolver fetches and installs its own copy, which collides with lemon-ng.
-# Drop the duplicated LEMON files (headers, static lib, pkgconfig, CMake config)
-# from this package; lemon-ng still provides them.
+# LEMON is supplied by the ablemon dependency: any copy of its files that the
+# build of the umbrella installs (headers, library, pkgconfig, CMake config)
+# would collide with it, and is dropped from this package.
 file(REMOVE_RECURSE
     "${CURRENT_PACKAGES_DIR}/include/lemon"
     "${CURRENT_PACKAGES_DIR}/share/lemon"

@@ -12,10 +12,10 @@ vcpkg port, so any project can pull `smspp` as a dependency.
 | daqp     | 0.10.3     | https://github.com/darnstrom/daqp           |
 | piqp     | 0.7.0      | https://github.com/PREDICT-EPFL/piqp        |
 | qpmad    | 1.5.1      | https://github.com/asherikov/qpmad          |
-| lemon-ng | 1.4.0      | https://github.com/dmeoli/lemon-ng          |
+| ablemon  | 1.9.0      | https://github.com/dmeoli/abLEMON           |
 | quadprog | 0.1.14     | https://github.com/quadprog/quadprog        |
 
-`stopt`, `cadical`, `daqp`, `piqp`, `qpmad` and `lemon-ng` are dependencies of
+`stopt`, `cadical`, `daqp`, `piqp`, `qpmad` and `ablemon` are dependencies of
 `smspp` that are not in the default vcpkg registry, so they are hosted here too:
 a project depending on `smspp` routes these packages to this single registry and
 needs no other.
@@ -26,9 +26,9 @@ triplet asks; its DLL exports every symbol, since DAQP declares none. `piqp`,
 another QP solver of the `milp` feature, is always built as a static library,
 since PIQP declares no symbol for a DLL, and `qpmad` is header-only;
 `qpoases`, `proxsuite` and `osqp`, the others, come from the default registry,
-whose port builds qpOASES as a static library only. `lemon-ng`, the LEMON of the
-`mcflemon` feature, is a maintained fork of LEMON, and is built as a static
-library, since LEMON declares no symbol for a DLL. `quadprog`, the solver of
+whose port builds qpOASES as a static library only. `ablemon`, the LEMON of the
+`mcflemon` feature, is abLEMON, the maintained fork of LEMON, and builds the
+shared or the static library as the triplet asks. `quadprog`, the solver of
 `QuadProgMILPSolver`, is a static library built from its C sources; it is
 under the GPL, so the `smspp` port does not depend on it, and only the
 manifest of the umbrella that `INSTALL.ps1` uses asks for it.
@@ -41,7 +41,7 @@ HiGHS and OSQP both define `csc_copy`.
 ## Using SMS++ as a dependency
 
 In your project's `vcpkg.json`, add `smspp` to `dependencies` and route it (and
-`stopt`, `cadical`, `daqp`, `piqp`, `qpmad` and `lemon-ng`) to this registry
+`stopt`, `cadical`, `daqp`, `piqp`, `qpmad` and `ablemon`) to this registry
 under `configuration.registries`:
 
 ```json
@@ -65,7 +65,7 @@ under `configuration.registries`:
           "daqp",
           "piqp",
           "qpmad",
-          "lemon-ng"
+          "ablemon"
         ]
       }
     ]

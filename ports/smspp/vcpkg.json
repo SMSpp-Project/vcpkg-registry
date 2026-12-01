@@ -1,7 +1,7 @@
 {
   "name": "smspp",
   "version": "0.8.0",
-  "port-version": 2,
+  "port-version": 3,
   "description": "A C++20 framework for modeling and solving block-structured mathematical optimization problems",
   "homepage": "https://gitlab.com/smspp/smspp-project",
   "license": "LGPL-3.0-only",
@@ -152,7 +152,10 @@
     "mcflemon": {
       "description": "Min-cost flow Solvers of LEMON",
       "dependencies": [
-        "lemon-ng",
+        {
+          "name": "ablemon",
+          "version>=": "1.9.0"
+        },
         {
           "name": "pthreads",
           "platform": "windows"
