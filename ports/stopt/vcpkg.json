@@ -1,6 +1,6 @@
 {
   "name": "stopt",
-  "version": "6.3",
+  "version": "7.1",
   "description": "A stochastic optimization library",
   "homepage": "https://gitlab.com/stochastic-control/StOpt",
   "dependencies": [

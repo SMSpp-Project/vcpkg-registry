@@ -9,7 +9,7 @@
       "port-version": 0
     },
     "daqp": {
-      "baseline": "0.10.3",
+      "baseline": "0.12.1",
       "port-version": 0
     },
     "lemon-ng": {
@@ -17,7 +17,7 @@
       "port-version": 1
     },
     "piqp": {
-      "baseline": "0.7.0",
+      "baseline": "0.8.2",
       "port-version": 0
     },
     "qpmad": {
@@ -33,7 +33,7 @@
       "port-version": 3
     },
     "stopt": {
-      "baseline": "6.3",
+      "baseline": "7.1",
       "port-version": 0
     }
   }

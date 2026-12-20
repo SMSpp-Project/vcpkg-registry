@@ -7,7 +7,7 @@ vcpkg_from_github(
     OUT_SOURCE_PATH SOURCE_PATH
     REPO darnstrom/daqp
     REF v${VERSION}
-    SHA512 cb998f325de76bbb3bd53d86cec1e7966531d455e5268c5359c09e150076f5a0d3b66d44dca93aac27b1fce47060a0bb1423a23ab0477e14ab4941bff9ac6884
+    SHA512 9e7beb4669e8868d99032f89dcaf6a85c310a8fdbafef49e0fdb14a434f25d0bcf11e8591f3820ba33333033c2f1b42956e5a08811098707e1ea7c91695933af
     HEAD_REF master
     PATCHES
         build-options.patch

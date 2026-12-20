@@ -7,10 +7,10 @@ vcpkg port, so any project can pull `smspp` as a dependency.
 | Port     | Version    | Upstream                                    |
 |----------|------------|---------------------------------------------|
 | smspp    | 0.8.0      | https://gitlab.com/smspp/smspp-project      |
-| stopt    | 6.3        | https://gitlab.com/stochastic-control/StOpt |
+| stopt    | 7.1        | https://gitlab.com/stochastic-control/StOpt |
 | cadical  | 3.0.1      | https://github.com/arminbiere/cadical       |
-| daqp     | 0.10.3     | https://github.com/darnstrom/daqp           |
-| piqp     | 0.7.0      | https://github.com/PREDICT-EPFL/piqp        |
+| daqp     | 0.12.1     | https://github.com/darnstrom/daqp           |
+| piqp     | 0.8.2      | https://github.com/PREDICT-EPFL/piqp        |
 | qpmad    | 1.5.1      | https://github.com/asherikov/qpmad          |
 | ablemon  | 1.9.0      | https://github.com/dmeoli/abLEMON           |
 | quadprog | 0.1.14     | https://github.com/quadprog/quadprog        |

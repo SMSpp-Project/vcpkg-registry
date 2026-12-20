@@ -1,6 +1,8 @@
+diff --git a/CMakeLists.txt b/CMakeLists.txt
+index 351d4fa..bf30d5e 100644
 --- a/CMakeLists.txt
 +++ b/CMakeLists.txt
-@@ -30,7 +30,7 @@
+@@ -41,7 +41,7 @@ if(NOT SOFT_WEIGHTS)
  endif()
  
  option (FASTER_MATH "Enable some faster math" ON)
@@ -9,7 +11,7 @@
      set(CMAKE_C_FLAGS "${CMAKE_C_FLAGS} -fassociative-math -fno-signed-zeros -fno-trapping-math")
  endif()
  
-@@ -69,41 +69,62 @@
+@@ -80,36 +80,62 @@ if(BENCHMARK)
  endif()
  
  
@@ -58,11 +60,29 @@
 +    target_link_libraries(${t} PRIVATE m)
 +  endforeach()
 +endif()
- 
--target_link_libraries(daqpstat daqp)
++
 +if(NOT MSVC)
 +  set(CMAKE_C_FLAGS "${CMAKE_C_FLAGS} -O3 -Wall -Wextra")
 +endif()
+ 
+-target_link_libraries(daqpstat daqp)
+ if(DAQP_MULTISTAGE)
+   if(NOT TARGET blasfeo)
+     find_package(blasfeo REQUIRED)
+   endif()
+-  target_link_libraries(daqp blasfeo)
+-  target_link_libraries(daqpstat blasfeo)
+-  target_compile_definitions(daqp PUBLIC DAQP_MULTISTAGE)
+-  target_compile_definitions(daqpstat PUBLIC DAQP_MULTISTAGE)
++  foreach(t ${daqp_targets})
++    target_link_libraries(${t} blasfeo)
++    target_compile_definitions(${t} PUBLIC DAQP_MULTISTAGE)
++  endforeach()
+ endif()
+ 
+ # C tests (random problems: number of tests and seed as arguments)
+@@ -134,17 +160,13 @@ if(TEST)
+ endif()
  
  # Install
 -install(TARGETS daqpstat EXPORT  ${PROJECT_NAME}Config

@@ -5,8 +5,8 @@ vcpkg_from_gitlab(
     GITLAB_URL https://gitlab.com
     OUT_SOURCE_PATH SOURCE_PATH
     REPO stochastic-control/StOpt
-    REF  v6.3
-    SHA512   fc3d8187685d0bd3444ba9c55e50c180211b4302bf043285879cacfc5899d13da68e2dc95f73fa2ccde3fdd07ac422dbb3ca446450f0f58e5332802b3baff6ae
+    REF  v7.1
+    SHA512   f494721c1ac5651a6ff088aa8a1707501704158d3fdca5ff2ba305e9ffa164db3d2a1d59fffbf972415a8ed9d5142f99d00b2b1fc0cedad93e82141c232c2f35
     HEAD_REF master
 )
 

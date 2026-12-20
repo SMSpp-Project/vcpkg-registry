@@ -1,6 +1,6 @@
 {
   "name": "daqp",
-  "version": "0.10.3",
+  "version": "0.12.1",
   "description": "DAQP, a dual active-set solver for convex quadratic programs",
   "homepage": "https://github.com/darnstrom/daqp",
   "license": "MIT",
